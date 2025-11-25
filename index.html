@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Park BaHyo — Works</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+      <!-- WELCOME OVERLAY : 처음 2.5초 동안만 보이는 화면 -->
+  <div class="welcome-overlay">
+    <div class="welcome-inner">
+      <img src="/image/welcome.jpg" alt="welcome image" class="welcome-image" />
+      <p class="welcome-text">저의 Web에 방문해주셔서 감사합니다.</p>
+    </div>
+  </div>
+  <!-- ==============================
+       HEADER
+  =============================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Park BaHyo</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#section-about">About</a>
+        <a href="#section-projects">Works</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==============================
+       MAIN
+  =============================== -->
+  <main>
+
+    <!-- ============================
+         SECTION 1 : HERO GRID + 더보기
+    ============================= -->
+    <section class="hero-grid" id="section-about">
+      <div class="container">
+        <h1 class="hero-title">A Small Step Towards</h1>
+        <h1 class="hero-midle">Big</h1>
+        <h1 class="hero-bottom">Change.</h1>
+        <p class="subtitle">Recent Projects</p>
+
+        <div class="grid-12">
+          <div class="grid-item" data-index="0"><img src="/image/apple.png" alt="project 1"></div>
+          <div class="grid-item" data-index="1"><img src="/image/battery3.png" alt="project 2"></div>
+          <div class="grid-item" data-index="2"><img src="/image/card.png" alt="project 3"></div>
+          <div class="grid-item" data-index="3"><img src="/image/gpt.png" alt="project 4"></div>
+
+          <div class="grid-item" data-index="4"><img src="/image/web page.png" alt="project 5"></div>
+
+          <!-- 중앙 텍스트 박스 -->
+          <div class="grid-textbox">
+            <h2 class="grid-title">BAHYO</h2>
+            <p class="text-sub">Project portfolio</p>
+          </div>
+
+          <div class="grid-item" data-index="5"><img src="/image/pokemon.png" alt="project 6"></div>
+
+          <div class="grid-item" data-index="6"><img src="/image/play list.png" alt="project 7"></div>
+          <div class="grid-item" data-index="7"><img src="/image/subway.png" alt="project 8"></div>
+          <div class="grid-item" data-index="8"><img src="/image/boarding pass.png" alt="project 9"></div>
+          <div class="grid-item" data-index="9"><img src="/image/boarding pass2.png" alt="project 10"></div>
+        </div>
+
+        <div class="more-wrap">
+          <button class="btn-more" id="openGallery" type="button">더보기</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         SECTION 2 : 소개 + 비주얼
+    ============================= -->
+    <section class="split-section">
+      <div class="container split-inner">
+        <div class="split-left">
+          <h3>아주 작은 한 걸음의 시작,<br/>스몰스텝</h3>
+          <p>스몰스텝은 아주 작지만 정확한 한 발을 내딛습니다. 고객사와 함께 빠른 완주를 위한 한 걸음 한 걸음을 나아갑니다.</p>
+          <a href="#section-projects" class="sec2-more-btn">→ more</a>
+        </div>
+
+        <div class="split-right">
+          <div class="visual" role="img" aria-label="Main visual image">
+            <img src="/image/kamen.png" alt="main visual">
+            <div class="visual-overlay">
+              <h2 class="visual-title">A Small Step Towards<br/>Big Change.</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         SECTION 3 : PROJECT GRID
+    ============================= -->
+    <section class="overlay-projects" id="section-projects">
+      <div class="container">
+        <h4 class="projects-heading">365 Days 24 Hours</h4>
+        <h4 class="projects-bottom">We are Ready to Step.</h4>
+
+        <div class="overlay-grid">
+          <div class="overlay-card">
+            <img src="/image/mob.jpg" alt="프로젝트 - Waglee & Jiglee">
+            <div class="overlay-label">캐릭터 생성</div>
+          </div>
+          <div class="overlay-card">
+            <img src="/image/aman.png" alt="프로젝트 - LOST ARK">
+            <div class="overlay-label">LOST ARK</div>
+          </div>
+          <div class="overlay-card">
+            <img src="/image/wagle_character_only.png" alt="프로젝트 - Wagle">
+            <div class="overlay-label">Wagle</div>
+          </div>
+          <div class="overlay-card">
+            <img src="/image/mococo.png" alt="프로젝트 - Mococo">
+            <div class="overlay-label">Mococo</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==============================
+       FOOTER
+  =============================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="contact-note">나는 할 수 있다. 느려도 포기하지 않고. 그게 나 니까.</div>
+      <div class="copyright">2025 © Park BaHyo</div>
+    </div>
+  </footer>
+
+  <!-- ==============================
+       DETAIL / GALLERY OVERLAY
+       (고정된 이미지 영역 + 고정 텍스트 영역)
+  =============================== -->
+  <div class="gallery-overlay" id="galleryOverlay" aria-hidden="true">
+    <div class="gallery-content" role="dialog" aria-modal="true">
+      <button class="close-btn" id="galleryClose" aria-label="close">×</button>
+
+      <!-- detail 전체 기준으로 좌/우에 배치된 화살표 -->
+      <button class="slide-btn slide-prev" id="slidePrev" aria-label="previous">‹</button>
+
+      <div class="detail-layout">
+        <div class="gallery-image-box">
+          <img id="galleryMainImage" src="" alt="gallery large">
+        </div>
+
+        <aside class="gallery-info" aria-label="image info">
+          <h3 id="galleryTitle">Title</h3>
+          <p id="galleryDesc">Description</p>
+        </aside>
+      </div>
+
+      <button class="slide-btn slide-next" id="slideNext" aria-label="next">›</button>
+    </div>
+  </div>
+
+  <!-- ==============================
+       고정 뮤직 플레이어
+  =============================== -->
+  <div class="music-player" id="musicPlayer">
+    <button class="music-btn" id="musicToggle" type="button">Play</button>
+    <div class="music-indicator">
+      <div class="music-indicator-inner"></div>
+    </div>
+
+    <!-- 여기 src에 실제 음악 파일 경로를 넣어주세요 -->
+    <!-- 예시: <audio id="bgmAudio" src="music/my-bgm.mp3"></audio> -->
+    <audio id="bgmAudio" src="music/videoplayback.weba">
+      <!-- 음악 파일 경로(src)를 설정하는 부분 -->
+    </audio>
+  </div>
+
+  <!-- ==============================
+       SCRIPT : 로직
+  =============================== -->
+  <script>
+  (function () {
+    // ----- 로고 클릭 → 새로고침 -----
+    const logo = document.querySelector('.logo');
+    if (logo) {
+      logo.addEventListener('click', function () {
+        window.location.reload();
+      });
+    }
+
+    // ============================
+    // GALLERY / DETAIL LOGIC
+    // ============================
+    const overlay = document.getElementById('galleryOverlay');
+    const mainImage = document.getElementById('galleryMainImage');
+    const titleEl = document.getElementById('galleryTitle');
+    const descEl = document.getElementById('galleryDesc');
+
+    const btnOpen = document.getElementById('openGallery');
+    const btnClose = document.getElementById('galleryClose');
+    const btnPrev = document.getElementById('slidePrev');
+    const btnNext = document.getElementById('slideNext');
+
+    const gridItems = Array.from(document.querySelectorAll('.grid-item'));
+    let currentIndex = 0;
+
+    // detail에 사용할 데이터
+    const images = [
+      { src: '/image/apple.png',            title: '프로젝트 1', desc: 'Apple 관련 프로젝트 설명입니다.' },
+      { src: '/image/battery3.png',         title: '프로젝트 2', desc: '배터리 상태 UI 개선 프로젝트입니다.' },
+      { src: '/image/card.png',             title: '프로젝트 3', desc: '카드 인터페이스 디자인 프로젝트입니다.' },
+      { src: '/image/gpt.png',              title: '프로젝트 4', desc: 'AI 보조 도구 인터페이스 작업입니다.' },
+      { src: '/image/web page.png',         title: '프로젝트 5', desc: '웹 페이지 전체 UX/UI 개선 프로젝트입니다.' },
+      { src: '/image/pokemon.png',          title: '프로젝트 6', desc: '게임 관련 IP를 활용한 프로모션 화면입니다.' },
+      { src: '/image/play list.png',        title: '프로젝트 7', desc: '플레이리스트 관리 화면 UI 작업입니다.' },
+      { src: '/image/subway.png',           title: '프로젝트 8', desc: '지하철 앱 UX/UI 디자인 프로젝트입니다.' },
+      { src: '/image/boarding pass.png',    title: '프로젝트 9', desc: '탑승권 UI 개편 프로젝트입니다.' },
+      { src: '/image/boarding pass2.png',   title: '프로젝트 10', desc: '탑승권 변형 레이아웃 실험 프로젝트입니다.' }
+    ];
+
+    function preload(index) {
+      const i = new Image();
+      const safeIndex = (index + images.length) % images.length;
+      i.src = images[safeIndex].src;
+    }
+
+    function showImage(index) {
+      currentIndex = (index + images.length) % images.length;
+
+      mainImage.classList.remove('fade-in');
+      void mainImage.offsetWidth; // reflow
+
+      const item = images[currentIndex];
+      mainImage.src = item.src;
+      titleEl.textContent = item.title;
+      descEl.textContent = item.desc;
+
+      requestAnimationFrame(() => mainImage.classList.add('fade-in'));
+
+      preload(currentIndex + 1);
+      preload(currentIndex - 1);
+    }
+
+    function openOverlay(index) {
+      if (!overlay) return;
+      overlay.classList.add('is-active');
+      overlay.setAttribute('aria-hidden', 'false');
+      showImage(index || 0);
+    }
+
+    function closeOverlay() {
+      if (!overlay) return;
+      overlay.classList.remove('is-active');
+      overlay.setAttribute('aria-hidden', 'true');
+    }
+
+    if (btnOpen) {
+      btnOpen.addEventListener('click', () => openOverlay(0));
+    }
+
+    // 각 썸네일 클릭 시 해당 인덱스로 detail 열기
+    gridItems.forEach((item) => {
+      item.addEventListener('click', () => {
+        const idx = parseInt(item.getAttribute('data-index') || '0', 10);
+        openOverlay(idx);
+      });
+    });
+
+    if (btnClose) {
+      btnClose.addEventListener('click', closeOverlay);
+    }
+
+    if (btnPrev) {
+      btnPrev.addEventListener('click', () => showImage(currentIndex - 1));
+    }
+
+    if (btnNext) {
+      btnNext.addEventListener('click', () => showImage(currentIndex + 1));
+    }
+
+    // ESC / 좌우 방향키
+    document.addEventListener('keydown', (e) => {
+      if (overlay && !overlay.classList.contains('is-active')) return;
+      if (e.key === 'Escape') closeOverlay();
+      if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
+      if (e.key === 'ArrowRight') showImage(currentIndex + 1);
+    });
+
+    // 터치 스와이프
+    if (mainImage) {
+      let startX = 0;
+      mainImage.addEventListener('touchstart', (e) => {
+        startX = e.touches[0].clientX;
+      });
+      mainImage.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (dx > 50) showImage(currentIndex - 1);
+        if (dx < -50) showImage(currentIndex + 1);
+      });
+    }
+
+    // ============================
+    // 뮤직 플레이어 토글
+    // ============================
+    const musicPlayer = document.getElementById('musicPlayer');
+    const musicToggle = document.getElementById('musicToggle');
+    const bgmAudio = document.getElementById('bgmAudio');
+
+    if (musicPlayer && musicToggle && bgmAudio) {
+      musicToggle.addEventListener('click', function () {
+        if (bgmAudio.paused) {
+          bgmAudio.play();
+          musicToggle.textContent = 'Stop';
+          musicPlayer.classList.add('is-playing');
+        } else {
+          bgmAudio.pause();
+          musicToggle.textContent = 'Play';
+          musicPlayer.classList.remove('is-playing');
+        }
+      });
+    }
+  })();
+  </script>
+
+</body>
+</html>
